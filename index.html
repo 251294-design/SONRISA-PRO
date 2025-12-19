@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonrisa Pro | Limpieza Dental de Nueva Generación</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .blob {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.3) 0%, rgba(37, 99, 235, 0.05) 100%);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        .floating {
+            animation: floating 4s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-25px) rotate(2deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #2563eb, #7c3aed, #db2777);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-shape {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-[#f8fafc] text-slate-900">
+
+    <div class="blob top-[-150px] left-[-150px]"></div>
+    <div class="blob bottom-[20%] right-[-150px]"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/60 backdrop-blur-2xl border-b border-white/20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="p-2.5 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-xl shadow-lg shadow-blue-200">
+                        <i class="fas fa-tooth text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tighter gradient-text">SONRISA PRO</span>
+                </div>
+                <div class="hidden lg:flex items-center space-x-10 font-bold text-slate-600">
+                    <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+                    <a href="#servicios" class="hover:text-blue-600 transition">Servicios</a>
+                    <a href="#contacto" class="px-6 py-3 bg-slate-900 text-white rounded-2xl hover:bg-blue-600 transition shadow-xl shadow-slate-200">
+                        Citas: 123456789
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section: RE-DISEÑADO -->
+    <section id="inicio" class="relative pt-32 lg:pt-48 pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Texto Izquierda -->
+            <div class="lg:col-span-7 relative z-10 text-center lg:text-left">
+                <div class="inline-flex items-center gap-3 px-5 py-2.5 rounded-full glass text-blue-700 font-bold text-sm mb-8 shadow-sm border border-blue-100">
+                    <span class="flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-2 w-2 rounded-full bg-blue-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
+                    </span>
+                    CALLE BOLIVIA | ABIERTO 7AM - 8PM
+                </div>
+                
+                <h1 class="text-6xl lg:text-8xl font-extrabold leading-[1] mb-8 tracking-tighter text-slate-900">
+                    "Tu sonrisa es tu mejor <br>
+                    <span class="gradient-text italic">carta de presentación"</span>
+                </h1>
+                
+                <p class="text-xl lg:text-2xl text-slate-500 mb-12 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    Experimenta la limpieza dental más avanzada de la ciudad. <span class="text-blue-600 font-bold">Sin dolor</span>, sin miedo, solo resultados brillantes.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-5 justify-center lg:justify-start items-center">
+                    <a href="#contacto" class="group relative px-12 py-6 bg-blue-600 text-white font-black rounded-3xl shadow-2xl shadow-blue-300 hover:bg-blue-700 transition-all text-xl overflow-hidden">
+                        <span class="relative z-10 uppercase tracking-tight">Agenda tu cita ahora</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                    </a>
+                    <div class="flex flex-col items-center lg:items-start">
+                        <div class="flex -space-x-3 mb-1">
+                            <img src="https://i.pravatar.cc/100?img=1" class="w-10 h-10 rounded-full border-2 border-white" alt="Usuario">
+                            <img src="https://i.pravatar.cc/100?img=5" class="w-10 h-10 rounded-full border-2 border-white" alt="Usuario">
+                            <img src="https://i.pravatar.cc/100?img=8" class="w-10 h-10 rounded-full border-2 border-white" alt="Usuario">
+                        </div>
+                        <p class="text-xs font-bold text-slate-400">MÁS DE 2,000 CITAS ÉXITOSAS</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen Derecha: RE-DISEÑADO CON ELEMENTOS INTERESANTES -->
+            <div class="lg:col-span-5 relative">
+                <div class="relative w-full max-w-lg mx-auto lg:ml-auto">
+                    <!-- Imagen Principal con máscara orgánica -->
+                    <div class="hero-shape overflow-hidden shadow-[0_50px_100px_-20px_rgba(37,99,235,0.3)] border-[12px] border-white relative z-10">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800" 
+                             alt="Limpieza dental profesional" 
+                             class="w-full h-[550px] object-cover hover:scale-110 transition duration-1000">
+                    </div>
+
+                    <!-- Tarjeta flotante 1: Confianza -->
+                    <div class="absolute -left-12 top-20 z-20 glass p-5 rounded-[2rem] shadow-2xl floating flex items-center gap-4">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-2xl flex items-center justify-center text-white text-xl">
+                            <i class="fas fa-shield-heart"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-black text-slate-900 leading-none">100% SEGURO</p>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Sin Sensibilidad</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta flotante 2: Oferta -->
+                    <div class="absolute -right-8 bottom-10 z-20 bg-yellow-400 p-6 rounded-[2.5rem] shadow-2xl flex flex-col items-center justify-center border-4 border-white rotate-6">
+                        <p class="text-xs font-black text-yellow-900 uppercase">PROMO HOY</p>
+                        <p class="text-4xl font-black text-slate-900">$49</p>
+                        <div class="h-1 w-12 bg-yellow-600 rounded-full mt-1"></div>
+                    </div>
+
+                    <!-- Círculo decorativo de fondo -->
+                    <div class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-blue-100/50 rounded-full blur-3xl"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl lg:text-5xl font-extrabold mb-6 italic tracking-tight">TODO LO QUE TU BOCA NECESITA</h2>
+                <div class="h-2 w-32 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Servicio 1 -->
+                <div class="group p-10 rounded-[40px] bg-[#f8fafc] border border-slate-100 hover:border-blue-200 hover:bg-white hover:shadow-2xl transition-all duration-500">
+                    <div class="w-20 h-20 bg-blue-100 rounded-3xl flex items-center justify-center text-4xl text-blue-600 mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 uppercase tracking-tighter text-slate-900">Limpieza Profunda</h3>
+                    <p class="text-slate-500 leading-relaxed mb-8">Uso de ultrasonido para eliminar sarro calcificado sin tocar el esmalte dental.</p>
+                    <div class="flex items-center gap-2 text-blue-600 font-bold">
+                        <span>Ver más</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </div>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="group p-10 rounded-[40px] bg-[#f8fafc] border border-slate-100 hover:border-indigo-200 hover:bg-white hover:shadow-2xl transition-all duration-500">
+                    <div class="w-20 h-20 bg-indigo-100 rounded-3xl flex items-center justify-center text-4xl text-indigo-600 mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 uppercase tracking-tighter text-slate-900">Cámara Intraoral</h3>
+                    <p class="text-slate-500 leading-relaxed mb-8">Mira en una pantalla HD el estado real de cada uno de tus dientes.</p>
+                    <div class="flex items-center gap-2 text-indigo-600 font-bold">
+                        <span>Ver más</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </div>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="group p-10 rounded-[40px] bg-[#f8fafc] border border-slate-100 hover:border-emerald-200 hover:bg-white hover:shadow-2xl transition-all duration-500">
+                    <div class="w-20 h-20 bg-emerald-100 rounded-3xl flex items-center justify-center text-4xl text-emerald-600 mb-8 group-hover:scale-110 transition">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 uppercase tracking-tighter text-slate-900">Blanqueamiento</h3>
+                    <p class="text-slate-500 leading-relaxed mb-8">Devuelve el tono blanco natural a tus dientes en una sola sesión express.</p>
+                    <div class="flex items-center gap-2 text-emerald-600 font-bold">
+                        <span>Ver más</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto e Info -->
+    <section id="contacto" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="bg-gradient-to-br from-blue-700 to-indigo-900 rounded-[60px] p-10 lg:p-20 shadow-3xl">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="flex-1 text-center lg:text-left">
+                        <h2 class="text-5xl lg:text-7xl font-black mb-10 leading-none tracking-tighter">¡EL MOMENTO <br> ES AHORA!</h2>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-center justify-center lg:justify-start gap-6">
+                                <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center text-2xl text-yellow-400">
+                                    <i class="fas fa-map-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-blue-200 text-sm font-bold uppercase tracking-widest">Ubicación</p>
+                                    <p class="text-2xl font-bold">Calle Bolivia, Centro</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-center lg:justify-start gap-6">
+                                <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center text-2xl text-yellow-400">
+                                    <i class="fas fa-calendar-days"></i>
+                                </div>
+                                <div>
+                                    <p class="text-blue-200 text-sm font-bold uppercase tracking-widest">Horario</p>
+                                    <p class="text-2xl font-bold">7:00 AM — 8:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-1 w-full max-w-md">
+                        <div class="bg-white p-10 rounded-[40px] text-slate-900 shadow-2xl">
+                            <p class="text-center font-black text-3xl mb-8 tracking-tighter text-blue-600">RESERVA TU ESPACIO</p>
+                            <a href="tel:123456789" class="block w-full py-6 bg-slate-900 text-white text-center rounded-3xl font-black text-2xl hover:bg-blue-600 transition mb-6 shadow-xl shadow-slate-200">
+                                <i class="fas fa-phone-alt mr-3"></i> 123456789
+                            </a>
+                            <p class="text-center text-slate-400 font-bold mb-8">O CONTÁCTANOS POR:</p>
+                            <div class="flex justify-center gap-5">
+                                <a href="#" class="w-14 h-14 bg-slate-100 rounded-2xl flex items-center justify-center text-2xl text-blue-600 hover:bg-blue-600 hover:text-white transition">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="w-14 h-14 bg-slate-100 rounded-2xl flex items-center justify-center text-2xl text-pink-600 hover:bg-pink-600 hover:text-white transition">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="w-14 h-14 bg-slate-100 rounded-2xl flex items-center justify-center text-2xl text-black hover:bg-black hover:text-white transition">
+                                    <i class="fab fa-tiktok"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decoración de fondo -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-[100px]"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-white text-center">
+        <div class="flex items-center justify-center gap-3 mb-6">
+            <div class="p-1.5 bg-slate-900 rounded-lg">
+                <i class="fas fa-tooth text-white"></i>
+            </div>
+            <span class="text-xl font-black tracking-tighter">SONRISA PRO</span>
+        </div>
+        <p class="text-slate-400 font-bold uppercase tracking-[0.3em] text-[10px]">CALLE BOLIVIA • ABIERTO DE 7AM A 8PM • AGENDA AL 123456789</p>
+    </footer>
+
+    <!-- Botón WhatsApp -->
+    <a href="https://wa.me/123456789" class="fixed bottom-10 right-10 w-20 h-20 bg-emerald-500 text-white rounded-full flex items-center justify-center text-4xl shadow-[0_20px_50px_rgba(16,185,129,0.4)] hover:scale-110 transition z-[100] animate-bounce">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
